@@ -82,7 +82,7 @@
   <header>
     <div class="backlink"><a href="https://news.davidvasek.work">&larr; All briefings</a></div>
     <h1>WWT Partners Weekly Briefing</h1>
-    <div class="meta">Compiled <strong>Monday, December 21, 2026</strong> &middot; Cisco, Dell Technologies, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud, VMware</div>
+    <div class="meta">Compiled <strong>Monday, December 28, 2026</strong> &middot; Cisco, Dell Technologies, HPE, NetApp, F5, Intel, NVIDIA, Microsoft, Palo Alto Networks, AWS, Google Cloud, VMware</div>
     <div class="toc">
       <a href="#cisco">Cisco</a>
       <a href="#dell">Dell</a>
@@ -106,13 +106,23 @@
   <section class="company cisco" id="cisco">
     <h2><span class="dot"></span>Cisco</h2>
     <div class="item">
+      <div class="headline"><span class="date">Dec 16</span>Cisco discloses exploited CVSS 10.0 remote code execution flaw in ASA and FTD firewall VPN (CVE-2026-131524)</div>
+      <p>Missed in last week's edition. The heap overflow in the VPN web server of Secure Firewall ASA and FTD lets an unauthenticated attacker run code as root or crash the device. Devices are exposed if SSL VPN, or IKEv2 remote-access VPN with client services, is enabled; Firewall Management Center is not affected. Cisco says it learned of exploitation in November and that there is no workaround. The flaw was fixed in the September 2026 hardening releases, but four related SSL VPN flaws disclosed the same day need newer builds, so check Cisco's advisory for the right target release. CISA added it to its Known Exploited Vulnerabilities catalog on Dec 16 with a Dec 19 federal deadline, and Censys counted about 132,000 internet-facing ASA/FTD hosts. Relevant to WWT firewall and managed-security customers: patch, then check for compromise. No new Cisco product or partner-program announcements were found for Dec 21&ndash;27.</p>
+      <div class="src"><a href="https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html" target="_blank">The Hacker News</a> &middot; <a href="https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/" target="_blank">SecurityWeek</a> &middot; <a href="https://sec.cloudapps.cisco.com/security/center/resources/asa_ftd_continued_attacks" target="_blank">Cisco Event Response</a> &middot; <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-cisco-asa-ftd-cve-2026-131524-20261219-csa/" target="_blank">Cloud Security Alliance</a></div>
+    </div>
+    <div class="item">
       <div class="headline"><span class="date">Dec 14</span>Cisco acquires stealth AI security startup Crimson Ray to bolster agentic security operations in Splunk</div>
       <p>Cisco bought Crimson Ray, a startup founded in June 2026 by former Google, Microsoft and Netskope engineers, whose team joins Splunk; terms were not disclosed. The deal surfaced via a LinkedIn post by Splunk SVP and GM Kamal Hathi rather than a press release. Crimson Ray builds an AI harness that pulls context from existing security tools into one workspace and turns investigations into reusable, auditable agents; it has no named customers, and coverage frames it as a team-and-technology buy. It is Cisco's fourth acquisition of 2026 (after Galileo, Astrix Security and WideField Security). Relevant to WWT Splunk SOC and agentic security conversations. No other new Cisco product or partner-program announcements were found for Dec 14&ndash;20; the virtual annual stockholder meeting was held Dec 15.</p>
       <div class="src"><a href="https://www.sdxcentral.com/news/cisco-acquires-mystery-ai-security-startup-crimson-ray/" target="_blank">SDxCentral</a> &middot; <a href="https://www.msspalert.com/news/cisco-acquires-startup-crimson-ray-to-enhance-splunk-ai-security" target="_blank">MSSP Alert</a> &middot; <a href="https://cxotoday.com/big-tech/cisco-acquires-stealth-ai-security-startup-crimson-ray-its-fourth-acquisition-of-2026/" target="_blank">CXOToday</a> &middot; <a href="https://www.dutchitchannel.nl/news/767462/cisco-neemt-ai-startup-crimson-ray-over" target="_blank">Dutch IT Channel</a></div>
     </div>
     <div class="item">
+      <div class="headline"><span class="date">Nov 23</span>Cisco and OpenAI launch Shirudo, an open-source project to shield Linux systems before patches land</div>
+      <p>Missed in earlier editions. Shirudo is an eBPF-based open-source runtime that lets teams apply small, targeted protections to running Linux systems without a reboot while the permanent patch is rolled out; Cisco says AI agents can write and test those shields. It is an open-source project rather than a priced Cisco product. Relevant to WWT vulnerability-management and Isovalent conversations.</p>
+      <div class="src"><a href="https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-and-openai-launch-shirudo-a-new-project-to-safeguard-agentic-ai.html" target="_blank">Cisco Newsroom</a> &middot; <a href="https://openai.com/index/introducing-shirudo/" target="_blank">OpenAI</a> &middot; <a href="https://isovalent.com/blog/post/cisco-openai-shirudo/" target="_blank">Isovalent</a></div>
+    </div>
+    <div class="item">
       <div class="headline"><span class="date">Nov 18&ndash;19</span>Splunk patches critical flaws across Splunk Enterprise, Enterprise Security and SOAR</div>
-      <p>Splunk published its November security advisories covering authentication bypass, SPL injection and privilege-escalation issues in Splunk Enterprise and Enterprise Security (including SPL injection via the Mission Control REST API), with fixed Splunk Enterprise releases 10.6.0, 10.4.5, 10.2.9, 10.0.12 and 9.4.17; SecurityWeek counts nearly 140 flaws fixed across three core products, and Canada's Cyber Centre also lists PCI Compliance and SOAR as affected. This is a patching item rather than a launch &mdash; relevant to WWT customers running Splunk on-premises. No new Cisco product or partner-program announcements were found for Nov 23&ndash;29.</p>
+      <p>Splunk published its November security advisories covering authentication bypass, SPL injection and privilege-escalation issues in Splunk Enterprise and Enterprise Security (including SPL injection via the Mission Control REST API), with fixed Splunk Enterprise releases 10.6.0, 10.4.5, 10.2.9, 10.0.12 and 9.4.17; SecurityWeek counts nearly 140 flaws fixed across three core products, and Canada's Cyber Centre also lists PCI Compliance and SOAR as affected. This is a patching item rather than a launch &mdash; relevant to WWT customers running Splunk on-premises.</p>
       <div class="src"><a href="https://advisory.splunk.com/advisories/SVD-2026-1103" target="_blank">Splunk Advisory (Enterprise)</a> &middot; <a href="https://advisory.splunk.com/advisories/SVD-2026-1106" target="_blank">Splunk Advisory (ES)</a> &middot; <a href="https://www.securityweek.com/splunk-patches-nearly-140-flaws-across-three-core-products/" target="_blank">SecurityWeek</a> &middot; <a href="https://www.cyber.gc.ca/en/alerts-advisories/splunk-security-advisory-av26-1196" target="_blank">Canadian Centre for Cyber Security</a></div>
     </div>
     <div class="item">
@@ -140,7 +150,7 @@
   <section class="company dell" id="dell">
     <h2><span class="dot"></span>Dell Technologies</h2>
     <div class="item empty">
-      <p>No new Dell Technologies product or partner announcements were found for Dec 14&ndash;20. Some SC26 AI Data Platform components were slated to become available starting in December; no availability confirmation was found. The most recent items remain SC26 (Nov 16) and fiscal Q3 results (Nov 24), below.</p>
+      <p>No new Dell Technologies product or partner announcements were found for Dec 21&ndash;27. Some SC26 AI Data Platform components were slated to become available starting in December; no availability confirmation was found. The most recent items remain fiscal Q3 results (Nov 24) and SC26 (Nov 16), below.</p>
     </div>
     <div class="item">
       <div class="headline"><span class="date">Nov 24</span>Fiscal Q3 2027: record $54.9B revenue, AI backlog hits $132.3B; FY27 revenue outlook raised to $202B</div>
@@ -162,7 +172,12 @@
   <section class="company hpe" id="hpe">
     <h2><span class="dot"></span>Hewlett Packard Enterprise</h2>
     <div class="item empty">
-      <p>No new HPE announcements were found for Dec 14&ndash;20. The HPE StoreOnce cyber vault appliance and Zerto 10.10 announced at Discover Barcelona were slated for December release; no shipping confirmation was found yet.</p>
+      <p>No new HPE announcements were found for Dec 21&ndash;27. The StoreOnce cyber vault appliance and Zerto 10.10 were due for general availability in December; no shipping confirmation was found yet.</p>
+    </div>
+    <div class="item">
+      <div class="headline"><span class="date">Early Dec</span>HPE adds partner incentives from Jan 1: 3% compute-plus-storage accelerator, up to 6% on networking wins, 0% financing</div>
+      <p>Missed in earlier editions. Announced around Discover Barcelona, HPE's changes give partners an additional 3% on qualifying New Business Opportunity deals that combine storage and compute, starting January 1, 2027, on top of existing incentives. Networking partners can earn up to 6% on qualifying new-customer or expansion wins, and qualifying deals through HPE Financial Services can get 0% financing for three years. Directly relevant to how WWT structures Q1 HPE compute, storage and Juniper networking deals; confirm eligibility rules in the HPE partner portal.</p>
+      <div class="src"><a href="https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-unlocks-more-ways-for-partners-to-earn-finance-and-win-across-its-full-portfolio.html" target="_blank">HPE Newsroom</a> &middot; <a href="https://www.storagereview.com/news/hpe-partner-incentives-3-percent-cross-portfolio-accelerator-6-percent-networking-0-percent-financing" target="_blank">StorageReview</a> &middot; <a href="https://www.channelinsider.com/channel-business/vendor-leadership-and-partner-programs/hpe-partner-program-incentives-services/" target="_blank">Channel Insider</a></div>
     </div>
     <div class="item">
       <div class="headline"><span class="date">Dec 1&ndash;3</span>HPE Discover Barcelona: validated AMD Helios rack with Juniper QFX5252, Marvis agentic harness, CX7300 agentic access switch, AI Factory with NVIDIA updates</div>
@@ -180,8 +195,8 @@
       <div class="src"><a href="https://www.hpcwire.com/off-the-wire/hpe-introduces-hybrid-hpc-storage-and-rack-management-controller/" target="_blank">HPCwire</a> &middot; <a href="https://www.theregister.com/storage/2026/11/13/hpe-debuts-hybrid-storage-configs-rising-ssd-costs-hit-supercomputing/5309679" target="_blank">The Register</a> &middot; <a href="https://www.storagenewsletter.com/2026/11/13/sc26-hpe-addresses-industry-demand-for-scalable-hpc-solutions-with-worlds-fastest-hybrid-supercomputing-storage-and-intelligent-rack-management/" target="_blank">StorageNewsletter</a> &middot; <a href="https://investors.hpe.com/" target="_blank">HPE IR</a></div>
     </div>
     <div class="item">
-      <div class="headline"><span class="date">Nov 1</span>Unified HPE and Juniper partner program (HPE Partner Ready Vantage) scheduled to take effect</div>
-      <p>Announced at HPE Discover in June, the unified program gives partners one set of tiers, competencies, compensation, portal and deal registration across networking, cloud and AI, with initial quote-to-cash integration in November and supply-chain unification targeted for end of 2027. Multiple outlets give Nov 1, 2026 as the start, but no post-launch confirmation was found, and one source says Juniper Networks Partner Advantage joins in 2027, so Juniper-specific timing is unclear. Relevant to WWT's HPE and Juniper partner-tier and incentive planning.</p>
+      <div class="headline"><span class="date">Nov 1</span>Unified HPE and Juniper partner program (HPE Partner Ready Vantage) takes effect</div>
+      <p>Announced at HPE Discover in June, the unified program gives partners one set of tiers, competencies, compensation, portal and deal registration across networking, cloud and AI, with initial quote-to-cash integration in November and supply-chain unification targeted for end of 2027. December coverage of HPE's new partner incentives (above) describes HPE and Juniper partners as under one framework since Nov 1; one earlier source said Juniper Networks Partner Advantage joins in 2027, so some Juniper-specific timing may still be phased. Relevant to WWT's HPE and Juniper partner-tier and incentive planning.</p>
       <div class="src"><a href="https://www.techpartner.news/news/hpe-unifies-partner-program-introduces-new-incentives-and-offers-626832" target="_blank">TechPartner.news</a> &middot; <a href="https://www.storagereview.com/news/hpe-unifies-hpe-and-juniper-partner-programs-under-partner-ready-vantage" target="_blank">StorageReview</a> &middot; <a href="https://www.channele2e.com/news/hpe-unifies-juniper-partner-program-expands-channel-only-cloud-and-ai-offers/" target="_blank">ChannelE2E</a></div>
     </div>
     <div class="item">
@@ -194,7 +209,7 @@
   <section class="company netapp" id="netapp">
     <h2><span class="dot"></span>NetApp</h2>
     <div class="item empty">
-      <p>No new NetApp product or partner announcements were found for Dec 14&ndash;20. The next scheduled event is fiscal Q3 2027 results, targeted for March 4, 2027.</p>
+      <p>No new NetApp product or partner announcements were found for Dec 21&ndash;27. The next scheduled event is fiscal Q3 2027 results, targeted for March 4, 2027.</p>
     </div>
     <div class="item">
       <div class="headline"><span class="date">Dec 1</span>Fiscal Q2 2027: record $2.30B revenue (+35%), product revenue +66%; FY27 outlook raised to $8.925&ndash;9.175B</div>
@@ -220,6 +235,9 @@
 
   <section class="company f5" id="f5">
     <h2><span class="dot"></span>F5</h2>
+    <div class="item empty">
+      <p>No new F5 product or partner announcements were found for Dec 21&ndash;27. Two items from earlier in December, per F5's own blog: NGINX commercial products are being renamed (NGINX Plus becomes F5 NGINX Enterprise; open-source names are unchanged), and F5 committed to post-quantum protection across its products by the end of 2027. The Dec 23 federal deadline for the AI Guardrails flaw (below) has now passed.</p>
+    </div>
     <div class="item">
       <div class="headline"><span class="date">Dec 9</span>F5 patches two zero-days exploited in the wild: BIG-IP APM remote code execution and an AI Guardrails/AI Red Team flaw</div>
       <p>Missed in last week's edition. F5's December advisories fixed CVE-2026-145717, a critical unauthenticated code-execution flaw in BIG-IP Access Policy Manager that applies when a VDI profile is configured (CVSS 9.8 v3.1 / 9.3 v4.0), and CVE-2026-144435, a server-side request forgery bug in F5 AI Guardrails and AI Red Team; F5 says both were exploited. CISA added the APM flaw to its Known Exploited Vulnerabilities catalog the same day, with the AI Guardrails flaw carrying a Dec 23 federal deadline. The batch also patched other BIG-IP and NGINX issues (reported counts vary, 13&ndash;15 flaws). Separately, reports say CISA listed CVE-2026-41225 &mdash; an authenticated iControl REST command-execution flaw (Manager role) &mdash; as exploited on Dec 16, but F5's own advisory does not state exploitation and one national CERT attributes the exploitation to a different bug, so treat that as unconfirmed. Relevant to WWT managed-security and F5 customers: prioritize APM/VDI hotfixes and restrict iControl REST exposure.</p>
@@ -240,6 +258,11 @@
   <section class="company intel" id="intel">
     <h2><span class="dot"></span>Intel</h2>
     <div class="item">
+      <div class="headline"><span class="date">Dec 22</span>Reuters: ByteDance, Alibaba and Tencent among customers committing to 2M+ Intel Crescent Island AI chips</div>
+      <p>Reuters reported, citing unnamed sources, that Chinese cloud companies have committed to buy more than 2 million of Intel's Crescent Island AI chips, potentially worth $16&ndash;22B, after NVIDIA paused shipments to China. The commitments appear non-binding: accounts differ on whether any firm orders exist. Mass production is expected in Q2 2027, and Intel has reportedly told customers it can supply a little over 500,000 chips a year, so the volume would take years to deliver. The new export-control bill (see the NVIDIA section) could also limit these sales. For WWT, it is an early demand signal for a non-NVIDIA inference option, not a confirmed order book. No official Intel product or partner announcements were found for Dec 21&ndash;27.</p>
+      <div class="src"><a href="https://live.euronext.com/en/financial-news/exclusive-intel-wins-major-china-ai-chip-commitments-nvidia-falters" target="_blank">Reuters (via Euronext)</a> &middot; <a href="https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters" target="_blank">SCMP</a> &middot; <a href="https://stockanalysis.com/news/intel-china-ai-chip-commitments-crescent-island/" target="_blank">StockAnalysis</a></div>
+    </div>
+    <div class="item">
       <div class="headline"><span class="date">Dec 15&ndash;17</span>Nikkei reports Intel is working with Toray Engineering on bonding machines to expand AI-chip advanced packaging; shares jump</div>
       <p>Nikkei Asia reported, citing people familiar with the matter, that Intel is co-developing customized bonding equipment with Japan's Toray Engineering to scale advanced packaging capacity for AI chips, with limited units already delivered; Intel has not announced the partnership. Outlets date the report Dec 15&ndash;16. Intel shares rose roughly 9% on Dec 17 amid the report and a broad chip-sector rally, though some analysts attribute the move mainly to the sector. No official Intel product or partner announcements were found for Dec 14&ndash;20. Worth watching for WWT as an indicator of Intel Foundry packaging traction with outside AI-chip customers; treat the Toray details as unconfirmed until Intel comments.</p>
       <div class="src"><a href="https://247wallst.com/investing/2026/12/17/intel-climbs-6-on-a-nikkei-report-of-a-toray-chip-packaging-deal-despite-wells-fargo-cutting-its-price-target-to-50/" target="_blank">24/7 Wall St.</a> &middot; <a href="https://finance.yahoo.com/technology/articles/intc-rises-premarket-report-toray-092842190.html" target="_blank">Yahoo Finance</a> &middot; <a href="https://www.fool.com/investing/2026/12/19/intel-stock-has-rallied-about-15-in-3-days-here-s-where-i-stand-on-it-now/" target="_blank">Motley Fool</a></div>
@@ -253,6 +276,21 @@
 
   <section class="company nvidia" id="nvidia">
     <h2><span class="dot"></span>NVIDIA</h2>
+    <div class="item">
+      <div class="headline"><span class="date">Dec 20&ndash;27</span>Congress unanimously passes AI chip export bill; Trump says he will let it become law without his signature</div>
+      <p>The Export Controls Modernization Act passed the Senate by unanimous consent on Dec 20 and the House 331&ndash;0 on Dec 21. It tightens limits on advanced chip and chipmaking-tool sales to China, requires location verification or similar safeguards on exported AI chips, extends licensing to remote (cloud) access and raises penalties. President Trump said on Dec 24 that he would sign it, then reversed on Dec 27, saying he will not sign but will let it become law; reports put that around Jan 1&ndash;2. It was not yet law at the time of writing, and China has threatened countermeasures. For WWT, expect chip-security and end-use requirements to reach multinational AI infrastructure deals across NVIDIA, AMD and Intel accelerators.</p>
+      <div class="src"><a href="https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html" target="_blank">CNBC</a> &middot; <a href="https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142" target="_blank">NBC News</a> &middot; <a href="https://www.axios.com/2026/12/27/trump-chip-exports-china-bill" target="_blank">Axios</a> &middot; <a href="https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/" target="_blank">Baker McKenzie</a> &middot; <a href="https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation" target="_blank">House Select Committee</a></div>
+    </div>
+    <div class="item">
+      <div class="headline"><span class="date">Dec 23</span>NYT: SpaceX on track to buy about $250B of NVIDIA chips in 2027, with outsized rebates</div>
+      <p>The New York Times, citing unnamed sources, reported that SpaceX is on track to spend about $250B on NVIDIA chips in 2027, more than a third of NVIDIA's projected sales, and that its rebates in some recent quarters exceeded those of all other customers combined, alongside faster deliveries and repairs. Neither company has confirmed the figure, which is a projection rather than a signed order; SpaceX's filings show $25.6B in non-cancelable commitments due in 2027. For WWT, demand this concentrated would bear on allocation and pricing for enterprise GPU buyers.</p>
+      <div class="src"><a href="https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt" target="_blank">The Next Web</a> &middot; <a href="https://techstrong.ai/articles/spacex-eyes-250-billion-nvidia-chip-order-report/" target="_blank">Techstrong.ai</a> &middot; <a href="https://finance.yahoo.com/markets/stocks/articles/nvidia-reportedly-gave-spacex-bigger-185055277.html" target="_blank">Yahoo Finance</a></div>
+    </div>
+    <div class="item">
+      <div class="headline"><span class="date">Dec 22</span>S&amp;P cuts NVIDIA credit rating to AA- with a negative outlook over governance and export probes</div>
+      <p>S&amp;P Global Ratings lowered NVIDIA one notch from AA, citing weak executive oversight, disclosed internal-control weaknesses and export-control investigations rather than its finances, which it still considers strong. A further cut is possible if the investigations materially damage its reputation or business prospects. No change to products or partner programs has been announced; the practical effect for WWT is limited.</p>
+      <div class="src"><a href="https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html" target="_blank">CNBC</a> &middot; <a href="https://asia.nikkei.com/business/markets/bonds/s-p-downgrades-nvidia-one-notch-amid-governance-concerns-export-scrutiny" target="_blank">Nikkei Asia</a> &middot; <a href="https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/" target="_blank">StockAnalysis</a></div>
+    </div>
     <div class="item">
       <div class="headline"><span class="date">Dec 15&ndash;18</span>NVIDIA reportedly halts China shipments of export-compliant AI chips; Commerce adds 47 entities over AI chip diversion; Lutnick grilled by Senate Banking</div>
       <p>On Dec 15, Reuters reported (citing unnamed sources) that NVIDIA told Chinese customers it is halting shipments of several AI chips that U.S. rules still allow it to sell there, including the L20 and RTX Pro 6000D, and cancelled planned trial shipments of the RTX Pro 5500; NVIDIA has not publicly confirmed the move or its reason. On Dec 17, Commerce Secretary Howard Lutnick testified at a combative Senate Banking hearing on export controls dominated by NVIDIA chip diversion; committee leaders asked NVIDIA board members and its general counsel to testify by Jan 29. On Dec 18, Commerce's BIS added 47 entities to the Entity List, mostly over diversion of advanced AI chips and servers, including Megaspeed International Indonesia (Megaspeed denies wrongdoing). For WWT, expect tighter end-use and customer-of-customer checks on NVIDIA deals, particularly with smaller cloud and offshore buyers.</p>
@@ -317,8 +355,10 @@
 
   <section class="company microsoft" id="microsoft">
     <h2><span class="dot"></span>Microsoft</h2>
-    <div class="item empty">
-      <p>No new Microsoft partner-program or major product announcements were confirmed for Dec 14&ndash;20. The exploited Exchange OWA zero-day (CVE-2026-145693, below) still has no permanent fix per the latest reports: the December Exchange SE security update did not include it, and Microsoft says the fix will come in a future Exchange SE update. A Dec 16 Partner Center notice on &ldquo;upcoming changes to Microsoft AI purchasing options&rdquo; was seen, but its details could not be corroborated and are omitted.</p>
+    <div class="item">
+      <div class="headline"><span class="date">Dec 16</span>Copilot Credit packs: CSP partner margin removed and list price up 25% from Jan 1</div>
+      <p>Last week's edition flagged this notice as uncorroborated; the details are now confirmed across several sources. From January 1, 2027, Microsoft removes the CSP partner margin on Copilot Credit Capacity Packs and raises the list price from $200 to $250 per 25,000 credits a month. New Copilot Credit pre-purchase plan (P3) purchases and renewals through CSP end the same day, with pay-as-you-go the recommended route. The changes apply to new purchases and renewals only, so WWT's CSP team should review any renewals that can close before year-end. Separately, no permanent fix was found for the exploited Exchange OWA zero-day (below); keep the mitigation in place. No other major Microsoft partner announcements were confirmed for Dec 21&ndash;27.</p>
+      <div class="src"><a href="https://learn.microsoft.com/en-us/partner-center/announcements/2026-december" target="_blank">Microsoft Partner Center</a> &middot; <a href="https://www.channelinsider.com/channel-business/news-microsoft-copilot-credit-pack-csp-margin/" target="_blank">Channel Insider</a> &middot; <a href="https://www.pax8.com/blog/pax8-and-microsoft-updates-for-december-2026-apac/" target="_blank">Pax8</a> &middot; <a href="https://opusmeum.net/news/copilot-credits-purchasing-changes-2027/" target="_blank">Opus Meum</a></div>
     </div>
     <div class="item">
       <div class="headline"><span class="date">Dec 6&ndash;8</span>Exploited Exchange OWA zero-day (CVE-2026-145693) still unpatched; December Patch Tuesday fixes two exploited zero-days</div>
@@ -345,6 +385,11 @@
   <section class="company panw" id="panw">
     <h2><span class="dot"></span>Palo Alto Networks</h2>
     <div class="item">
+      <div class="headline"><span class="date">Dec 23</span>Palo Alto Networks to acquire Terra Security for AI-driven offensive security testing</div>
+      <p>Terra uses AI agents to probe web applications, APIs, cloud, identity and networks, and to report which weaknesses can actually be chained into an attack. After closing, expected in PANW's fiscal Q3 2027 (Feb&ndash;Apr 2027), it is to be built into Cortex, sold standalone and offered as a managed service through Unit 42, which already offers the technology. Terms were not disclosed; Israeli media estimates range from about $500M to $550M. It is PANW's second deal announced in a week, after Clutch Security (below). Relevant to WWT exposure-management, penetration-testing and Cortex conversations.</p>
+      <div class="src"><a href="https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/" target="_blank">SecurityWeek</a> &middot; <a href="https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/" target="_blank">CyberScoop</a> &middot; <a href="https://securitybrief.com.au/story/palo-alto-networks-to-buy-terra-security-for-cortex" target="_blank">SecurityBrief</a></div>
+    </div>
+    <div class="item">
       <div class="headline"><span class="date">Dec 17</span>Palo Alto Networks to acquire Clutch Security for AI agent and non-human identity security</div>
       <p>Palo Alto Networks agreed to acquire Clutch Security, which discovers and secures non-human identities such as API keys, tokens and AI agent credentials. Clutch's technology is to be integrated into Prisma AIRS and the Idira identity platform after closing, expected in PANW's fiscal Q3 2027 (Feb&ndash;Apr 2027). A reported price of about $500M in cash plus milestones has not been confirmed by either company. It follows the CyberArk acquisition and the planned Koi and Applied Compute deals, extending PANW's push into agentic identity &mdash; relevant to WWT identity and AI security platformization conversations.</p>
       <div class="src"><a href="https://finance.yahoo.com/news/palo-alto-networks-announces-plans-085201868.html" target="_blank">Yahoo Finance</a> &middot; <a href="https://www.kuppingercole.com/blog/deshpande/palo-alto-networks-to-acquire-clutch-security" target="_blank">KuppingerCole</a> &middot; <a href="https://thenextweb.com/news/palo-alto-networks-clutch-security-ai-agent-identities" target="_blank">The Next Web</a></div>
@@ -364,7 +409,7 @@
   <section class="company aws" id="aws">
     <h2><span class="dot"></span>AWS</h2>
     <div class="item empty">
-      <p>No new AWS partner-program or major product announcements were found for Dec 14&ndash;20 beyond the continued rollout of re:Invent launches (below). AWS had said its Saudi Arabia Region is on track to launch in December; one secondary source says services are now being listed there, but general availability was not confirmed by AWS sources.</p>
+      <p>No new AWS partner-program or major product announcements were found for Dec 21&ndash;27; activity was limited to routine service updates. AWS had said its Saudi Arabia Region would launch in December, but no AWS confirmation of general availability was found.</p>
     </div>
     <div class="item">
       <div class="headline"><span class="date">Nov 30&ndash;Dec 4</span>re:Invent 2026: AWS Greenlight and AWS Context for agents, P7 Vera Rubin UltraServers, Graviton5 instances, Trainium3SR, Nitro V7</div>
@@ -390,8 +435,10 @@
 
   <section class="company gcp" id="gcp">
     <h2><span class="dot"></span>Google Cloud</h2>
-    <div class="item empty">
-      <p>No new Google Cloud product or partner announcements were found for Dec 14&ndash;20. Earlier in December, Tech Mahindra expanded its Google Cloud partnership (Dec 3), including rolling out Gemini Enterprise to 50,000 employees.</p>
+    <div class="item">
+      <div class="headline"><span class="date">Dec 15</span>Google Cloud expands six distribution partnerships to take Gemini and Workspace to smaller businesses</div>
+      <p>Missed in last week's edition. Google Cloud broadened agreements with Ingram Micro, TD SYNNEX, Pax8, Arrow Electronics, SoftwareOne and Digicloud Africa so resellers and MSPs can sell Gemini, Google Workspace and security tools to small and midsize customers, with subscription management built into platforms such as Ingram's Xvantage, TD SYNNEX's StreamOne and Arrow's ArrowSphere. For WWT, it mainly signals more channel competition below the enterprise tier. No new Google Cloud product or partner announcements were found for Dec 21&ndash;27.</p>
+      <div class="src"><a href="https://www.channeldive.com/news/google-cloud-recruits-igram-micro-td-synnex-to-drive-midmarket-ai-adoption/885976/" target="_blank">Channel Dive</a> &middot; <a href="https://itbrief.asia/story/google-cloud-expands-ai-distribution-through-six-partners" target="_blank">IT Brief</a> &middot; <a href="https://www.globenewswire.com/news-release/2026/12/15/3421643/0/en/pax8-expands-google-cloud-partnership-to-provide-more-ai-solutions-to-partners-and-smbs-across-north-america-and-emea.html" target="_blank">Pax8 (GlobeNewswire)</a></div>
     </div>
     <div class="item">
       <div class="headline"><span class="date">Nov 19</span>Fujitsu expands Google Cloud partnership: AI security, high-security cloud, forward-deployed engineers</div>
@@ -412,10 +459,18 @@
 
   <section class="company vmware" id="vmware">
     <h2><span class="dot"></span>VMware (Broadcom)</h2>
+    <div class="item empty">
+      <p>No new VMware product or partner announcements were found for Dec 21&ndash;27.</p>
+    </div>
     <div class="item">
       <div class="headline"><span class="date">Dec 17</span>Broadcom patches critical VM-escape flaws across ESX, vCenter, Workstation and Fusion</div>
       <p>Broadcom disclosed 13 VMware vulnerabilities, including critical flaws (three or four, depending on the report, rated up to CVSS 9.3) that could let an attacker with administrator access inside a virtual machine execute code on the host. The advisory also covers Workstation for Windows privilege-escalation bugs. Broadcom revised it on Dec 18 to name vCenter 9.0.2.0400 as the fix for VCF and vSphere Foundation 9.0.x; Workstation and Fusion 26H2 and Remote Console 13.1.2 are listed as fixed releases. Some reports date the release Dec 18. No exploitation has been reported. This is the latest in a run of critical VMware advisories since November &mdash; relevant to WWT managed services and VMware customers' patch planning. No new VMware product or partner announcements were found for Dec 14&ndash;20.</p>
       <div class="src"><a href="https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html" target="_blank">The Hacker News</a> &middot; <a href="https://cybersecuritynews.com/critical-vmware-code-execution-flaws" target="_blank">Cybersecurity News</a></div>
+    </div>
+    <div class="item">
+      <div class="headline"><span class="date">Dec 15</span>Second vCenter authentication bypass (CVE-2026-123903) now confirmed exploited</div>
+      <p>Missed in last week's edition. CISA added the CVSS 9.8 flaw in vCenter's directory service to its Known Exploited Vulnerabilities catalog on Dec 15, with a Dec 18 federal deadline. Broadcom fixed it in November's VMSA-2026-0011 (below), but patching does not remove any administrator accounts an attacker has already created. For WWT managed services and VMware customers: confirm the November vCenter update is installed and review vCenter accounts for signs of compromise.</p>
+      <div class="src"><a href="https://securityonline.info/cisa-kev-catalog-vmware-vcenter-onlyoffice/" target="_blank">Security Online</a> &middot; <a href="https://shiftdelete.net/en/cisa-kev-vmware-vcenter-cve-2026-123903-exploited" target="_blank">ShiftDelete</a> &middot; <a href="https://www.lupovis.io/blog/vcenter-cve-2026-123903-exploitation-before-kev" target="_blank">Lupovis</a></div>
     </div>
     <div class="item">
       <div class="headline"><span class="date">Dec 9</span>Broadcom fiscal Q4 2026: revenue $35.4B (+97%); infrastructure software (incl. VMware) up 28% to $8.9B</div>
@@ -443,6 +498,11 @@
       <div class="src"><a href="https://www.globenewswire.com/news-release/2026/12/15/3421616/0/en/crogl-expands-u-s-military-cyber-defense-work-through-army-s-project-griffin.html" target="_blank">GlobeNewswire</a> &middot; <a href="https://www.wwt.com/news/crogl-crogl-expands-us-military-cyber-defense-work-through-armys-project-griffin" target="_blank">WWT</a> &middot; <a href="https://defensescoop.com/2026/10/28/army-aws-wwt-ai-cybersecurity-project-griffin/" target="_blank">DefenseScoop</a> &middot; <a href="https://www.army.mil/article/296330" target="_blank">Army.mil</a></div>
     </div>
     <div class="item">
+      <div class="headline"><span class="date">Nov 23</span>CrowdStrike to acquire Zscaler in an all-stock deal worth about $43.9B</div>
+      <p>Missed in earlier editions. Zscaler holders would receive 1.135 CrowdStrike shares per share, bringing zero-trust network security onto the Falcon platform. Closing is expected in the second half of CrowdStrike's fiscal 2028, and the deal was still pending as of mid-December. It would create a larger platform rival to Palo Alto Networks and Cisco, so it is worth raising in WWT customers' endpoint, SASE and multi-year renewal planning.</p>
+      <div class="src"><a href="https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-acquire-zscaler-bringing-network-security-and-zero" target="_blank">CrowdStrike IR</a> &middot; <a href="https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html" target="_blank">CNBC</a> &middot; <a href="https://futurumgroup.com/insights/crowdstrike-buys-zscaler-sketching-a-future-of-endpoint-and-network-as-one/" target="_blank">Futurum</a></div>
+    </div>
+    <div class="item">
       <div class="headline"><span class="date">Sep 17</span>Netris and WWT partner to deliver end-to-end AI factory network automation</div>
       <p>Netris, an AI network automation and multi-tenancy platform, announced a strategic partnership directly with WWT: WWT is standardizing on the Netris NAAM platform as the network automation, abstraction, and multi-tenancy foundation for its complete, end-to-end AI factory infrastructure offering, with Netris NAAM now part of WWT's Advanced Technology Center. This is a WWT-specific partnership announcement rather than general partner news &mdash; directly relevant to any AI factory / GPU cluster conversation.</p>
       <div class="src"><a href="https://www.wwt.com/news/netris-netris-and-world-wide-technology-partner-to-deliver-complete-end-to-end-ai-factory-infrastructure" target="_blank">WWT</a></div>
@@ -450,7 +510,7 @@
   </section>
 
   <footer>
-    Static snapshot &middot; compiled December 21, 2026 from public web search of official newsroom and press sources &middot; not auto-refreshing &middot; updated weekly (Monday mornings)
+    Static snapshot &middot; compiled December 28, 2026 from public web search of official newsroom and press sources &middot; not auto-refreshing &middot; updated weekly (Monday mornings)
   </footer>
 
 </div>
